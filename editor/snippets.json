@@ -1,0 +1,12 @@
+{
+  "absolute_error_mean": {
+    "prefix": "absolute_error_mean",
+    "body": "absolute_error_mean(${1:actual}, ${2:predicted})",
+    "description": "Absolute Error Mean \u00b7 Summarize average absolute deviation between paired targets and predictions. Empty or unequal batches return minus one."
+  },
+  "Import absolute_error_mean": {
+    "prefix": "use_absolute_error_mean",
+    "body": "use vendor::absolute_error_mean::absolute_error_mean;",
+    "description": "Import the installed Absolute Error Mean module"
+  }
+}

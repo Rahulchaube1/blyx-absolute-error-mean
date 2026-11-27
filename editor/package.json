@@ -1,0 +1,28 @@
+{
+  "name": "blyx-absolute-error-mean",
+  "displayName": "Absolute Error Mean for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Summarize average absolute deviation between paired targets and predictions. Empty or unequal batches return minus one.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/absolute_error_mean.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-absolute-error-mean.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}
