@@ -6,6 +6,9 @@ Summarize average absolute deviation between paired targets and predictions. Emp
 
 Learning, forecasting and statistics · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-absolute-error-mean](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-absolute-error-mean.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-absolute-error-mean)
+
 ## Function
 
 ```blyx
